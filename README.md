@@ -98,15 +98,7 @@ Pass them to `Memory(...)` or set them as environment variables.
 | `api_key` | `MEM_MINI_API_KEY` | Its key | |
 | `model` | `MEM_MINI_MODEL` | A small, fast model is enough | |
 
-The rest are in [`settings.py`](mem_mini/settings.py).
-
-## 🚧 Limits
-
-* One file is one user.
-* English out of the box. Other languages need a multilingual embedding model, set with `MEM_MINI_EMBED`, and are only lightly tried.
-* Write and dream have only been run on DeepSeek so far.
-* It runs wherever your agent's Python runs: a server or a Linux board. It has not been tried on a Raspberry Pi yet.
-* Dreaming runs when you run it. Use a scheduler such as cron.
+The embedding model is English. For other languages, set `MEM_MINI_EMBED` to a multilingual one.
 
 ## 🛠️ Stack
 
