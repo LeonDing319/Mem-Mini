@@ -70,7 +70,7 @@ warm_up()                                         # once, when your program star
 memory = Memory(assistant="Nova", user="Sam", path="sam.sqlite")
 system_prompt = YOUR_PERSONA + "\n\n" + memory.opening()
 
-# the person finishes a sentence
+# the user turn ends
 reply = your_llm(text + memory.recall(text))      # retrieval: a few ms, no LLM call
 
 # both sides have spoken
