@@ -8,8 +8,6 @@ Memory for voice AI and AI hardware. In code that stays readable.
 
 # Mem-Mini
 
-A memory system for voice agents and AI hardware. Write in the background, retrieve in milliseconds, dream at night.
-
 A voice agent has a few hundred milliseconds to answer, and memory should not take any of them. Mem-Mini retrieves with an embedding search on your own machine and adds zero LLM calls before the reply.
 
 ## 🚀 Quick start
