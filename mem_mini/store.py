@@ -1,5 +1,5 @@
 """
-Long-term memory: one small SQLite file per person.
+The memory file: one small SQLite file per person.
 
     semantic     lasting facts about the person, one per row       "Has a puppy named Bobo"
     episodic     things that happened, one per row, with the time  a call summary, something seen
