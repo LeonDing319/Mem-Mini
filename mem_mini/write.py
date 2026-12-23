@@ -24,6 +24,7 @@ Drop: passing moments (a sneeze, today's weather), anything only {assistant} sai
 A fact is kept only if knowing it would change how {assistant} answers later.
 
 Write each fact as one short sentence with no subject, like "Has a puppy named Bobo".
+When something changed, write the change itself, like "Renamed the puppy from Bobo to Max".
 Keep the speaker's own words for names and things. One piece of news is one fact: do not
 split it into several, and do not add small details about other people.
 kind is one of: {kinds}.

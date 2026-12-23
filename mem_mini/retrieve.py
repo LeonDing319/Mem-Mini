@@ -56,7 +56,7 @@ def hot_cache(db, s, camera: bool = False) -> str:
     the last things looked at, so a new one can be linked to them without a search."""
     parts = [f"Today is {day(time.time())}."]
     if not store.facts(db) and not store.episodes(db):
-        return parts[0] + f"\n\nThis is your first call with {s.user}. You know nothing about them yet."
+        return parts[0] + f"\n\nThis is your first call with {s.user}. You have no memories of them yet."
     if profile := profile_text(db):
         parts.append(f"What you know about {s.user}:\n" + profile)
     if how := store.latest(db, "procedural"):

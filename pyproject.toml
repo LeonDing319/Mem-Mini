@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Memory for voice AI and AI hardware. In code that stays readable."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.15"
 dependencies = [
     "fastembed>=0.7",
     "httpx[socks]>=0.27",

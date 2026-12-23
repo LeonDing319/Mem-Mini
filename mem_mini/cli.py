@@ -15,9 +15,18 @@ import httpx
 
 from . import retrieve, store
 from .memory import Memory
+from .settings import Settings
 
 PERSONA = ("You are {assistant}, a voice assistant on a call with {user}. "
            "Reply the way people talk: one to three short sentences, no lists.")
+
+
+def model_or_exit() -> None:
+    """chat and dream need a model. Say so in one line, not in a traceback."""
+    s = Settings()
+    missing = [name for name, value in (("MEM_MINI_API_KEY", s.api_key), ("MEM_MINI_MODEL", s.model)) if not value]
+    if missing:
+        sys.exit("Set " + " and ".join(missing) + " first (see the README).")
 
 
 def show() -> None:
@@ -69,6 +78,8 @@ async def night() -> None:
 
 def main() -> None:
     command = sys.argv[1] if len(sys.argv) > 1 else ""
+    if command in ("chat", "dream"):
+        model_or_exit()
     if command == "chat":
         asyncio.run(chat())
     elif command == "show":
