@@ -2,8 +2,8 @@
 Look at and try a memory file without a voice call.
 
     mem-mini chat     type as the user; an empty line hangs up
-    mem-mini show     everything in the file
-    mem-mini dream    run the nightly tidy now
+    mem-mini show     every memory in the file
+    mem-mini dream    run dreaming (the nightly consolidation) now
 
 chat goes through the same steps as a real call. Only ears and mouth are missing.
 The replies come from the same endpoint and model as the background jobs (settings.py).
