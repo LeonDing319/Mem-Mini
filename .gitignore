@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.pytest_cache/
+dist/
+uv.lock
+*.sqlite
+.env
+.DS_Store
